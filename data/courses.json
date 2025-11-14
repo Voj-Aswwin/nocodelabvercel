@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cursor",
+    "title": "Cursor",
+    "icon": "🚀",
+    "description": "Learn to build using AI-powered coding.",
+    "difficulty": "Beginner",
+    "cards": "cursor-cards.json"
+  },
+  {
+    "id": "glide",
+    "title": "Glide",
+    "icon": "📱",
+    "description": "Build apps with data, instantly.",
+    "difficulty": "Beginner",
+    "cards": "glide-cards.json"
+  },
+  {
+    "id": "windsurf",
+    "title": "Windsurf",
+    "icon": "🌊",
+    "description": "AI-powered development environment.",
+    "difficulty": "Intermediate",
+    "cards": "windsurf-cards.json"
+  },
+  {
+    "id": "design-thinking",
+    "title": "Design Thinking",
+    "icon": "💡",
+    "description": "Master the art of user-centered design.",
+    "difficulty": "Beginner",
+    "cards": "design-thinking-cards.json"
+  }
+]
+

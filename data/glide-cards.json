@@ -1,0 +1,83 @@
+[
+  {
+    "type": "concept",
+    "title": "What is Glide?",
+    "text": "Glide is a no-code platform that turns your spreadsheets into beautiful, functional apps without writing any code."
+  },
+  {
+    "type": "concept",
+    "title": "Why Glide?",
+    "text": "Build professional apps in minutes by connecting to Google Sheets, Airtable, or Excel. Perfect for rapid prototyping."
+  },
+  {
+    "type": "concept",
+    "title": "Data Sources",
+    "text": "Glide connects to Google Sheets, Airtable, Excel, and more. Your data stays in sync automatically."
+  },
+  {
+    "type": "quiz",
+    "question": "What can Glide connect to?",
+    "options": ["Only Google Sheets", "Google Sheets, Airtable, Excel, and more"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Building Your App",
+    "text": "Start with a template or build from scratch. Add screens, components, and actions using Glide's visual builder."
+  },
+  {
+    "type": "concept",
+    "title": "Components",
+    "text": "Use lists, cards, forms, buttons, and more. Glide's components are pre-built and customizable to match your needs."
+  },
+  {
+    "type": "quiz",
+    "question": "Can you customize Glide components?",
+    "options": ["No", "Yes, they're customizable"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Actions & Workflows",
+    "text": "Add actions like sending emails, updating data, or navigating between screens. Build complex workflows visually."
+  },
+  {
+    "type": "concept",
+    "title": "Publishing",
+    "text": "Publish your app instantly. Share via link, embed on websites, or distribute through app stores."
+  },
+  {
+    "type": "quiz",
+    "question": "How can you share a Glide app?",
+    "options": ["Only via link", "Link, embed, or app stores"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Templates",
+    "text": "Start with templates for common use cases like directories, CRMs, event apps, or inventory management."
+  },
+  {
+    "type": "concept",
+    "title": "Real-time Updates",
+    "text": "Changes to your data source automatically sync to your app. Users always see the latest information."
+  },
+  {
+    "type": "quiz",
+    "question": "Do data changes sync automatically?",
+    "options": ["Yes", "No, manual sync required"],
+    "answer": 0
+  },
+  {
+    "type": "concept",
+    "title": "Best Practices",
+    "text": "Organize your data well, use consistent naming, test on mobile, and leverage Glide's community templates."
+  },
+  {
+    "type": "quiz",
+    "question": "Should you test Glide apps on mobile?",
+    "options": ["Yes", "No, desktop only"],
+    "answer": 0
+  }
+]
+

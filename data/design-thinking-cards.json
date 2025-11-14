@@ -1,0 +1,83 @@
+[
+  {
+    "type": "concept",
+    "title": "What is Design Thinking?",
+    "text": "Design Thinking is a human-centered approach to innovation that puts user needs at the core of problem-solving."
+  },
+  {
+    "type": "concept",
+    "title": "The Five Stages",
+    "text": "Empathize, Define, Ideate, Prototype, and Test. These stages guide you from understanding users to creating solutions."
+  },
+  {
+    "type": "concept",
+    "title": "Empathize",
+    "text": "Understand your users deeply. Observe, interview, and immerse yourself in their world to discover real needs."
+  },
+  {
+    "type": "quiz",
+    "question": "What is the first stage of Design Thinking?",
+    "options": ["Prototype", "Empathize"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Define",
+    "text": "Synthesize your research into a clear problem statement. Focus on the user's needs, not your assumptions."
+  },
+  {
+    "type": "concept",
+    "title": "Ideate",
+    "text": "Brainstorm wildly. Generate as many ideas as possible without judgment. Quantity leads to quality."
+  },
+  {
+    "type": "quiz",
+    "question": "In Ideate, should you judge ideas immediately?",
+    "options": ["Yes", "No, generate many first"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Prototype",
+    "text": "Build quick, low-fidelity versions of your ideas. Prototypes help you learn fast and cheaply."
+  },
+  {
+    "type": "concept",
+    "title": "Test",
+    "text": "Test your prototypes with real users. Learn what works, what doesn't, and iterate based on feedback."
+  },
+  {
+    "type": "quiz",
+    "question": "Should prototypes be perfect?",
+    "options": ["Yes, always", "No, quick and low-fidelity"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Iterative Process",
+    "text": "Design Thinking is not linear. Move back and forth between stages as you learn and refine your solution."
+  },
+  {
+    "type": "concept",
+    "title": "User-Centered",
+    "text": "Always start with the user. Their needs, pain points, and desires should drive every decision you make."
+  },
+  {
+    "type": "quiz",
+    "question": "Is Design Thinking a linear process?",
+    "options": ["Yes", "No, it's iterative"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Mindset",
+    "text": "Embrace ambiguity, be curious, and stay open to learning. Design Thinking is as much mindset as method."
+  },
+  {
+    "type": "quiz",
+    "question": "Should you embrace ambiguity in Design Thinking?",
+    "options": ["Yes", "No, avoid it"],
+    "answer": 0
+  }
+]
+

@@ -1,0 +1,83 @@
+[
+  {
+    "type": "concept",
+    "title": "What is Windsurf?",
+    "text": "Windsurf is an AI-powered development environment that combines coding, AI assistance, and cloud-based workflows."
+  },
+  {
+    "type": "concept",
+    "title": "AI-First Approach",
+    "text": "Windsurf integrates AI directly into your workflow, making it feel natural and seamless as you code."
+  },
+  {
+    "type": "concept",
+    "title": "Cloud-Based",
+    "text": "Work from anywhere with Windsurf's cloud-based environment. No local setup required."
+  },
+  {
+    "type": "quiz",
+    "question": "Is Windsurf cloud-based?",
+    "options": ["Yes", "No, local only"],
+    "answer": 0
+  },
+  {
+    "type": "concept",
+    "title": "Collaboration",
+    "text": "Windsurf makes team collaboration easy with shared workspaces and real-time editing capabilities."
+  },
+  {
+    "type": "concept",
+    "title": "AI Context",
+    "text": "The AI understands your entire project context, making suggestions that fit your codebase architecture."
+  },
+  {
+    "type": "quiz",
+    "question": "Does Windsurf support team collaboration?",
+    "options": ["Yes", "No"],
+    "answer": 0
+  },
+  {
+    "type": "concept",
+    "title": "Getting Started",
+    "text": "Sign up, create a workspace, and start coding. Windsurf handles the environment setup for you."
+  },
+  {
+    "type": "concept",
+    "title": "Features",
+    "text": "Enjoy AI code completion, chat assistance, terminal access, and Git integration all in one place."
+  },
+  {
+    "type": "quiz",
+    "question": "What features does Windsurf offer?",
+    "options": ["Only AI chat", "AI completion, chat, terminal, Git"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Workflow Integration",
+    "text": "Windsurf integrates with your existing tools and workflows, making the transition smooth."
+  },
+  {
+    "type": "concept",
+    "title": "Best Practices",
+    "text": "Use clear prompts, leverage AI for repetitive tasks, and review suggestions to learn and improve."
+  },
+  {
+    "type": "quiz",
+    "question": "Should you review AI suggestions?",
+    "options": ["Yes, always", "No, trust blindly"],
+    "answer": 0
+  },
+  {
+    "type": "concept",
+    "title": "Advanced Usage",
+    "text": "Master Windsurf by using it for debugging, refactoring, documentation, and exploring new frameworks."
+  },
+  {
+    "type": "quiz",
+    "question": "Can Windsurf help with debugging?",
+    "options": ["Yes", "No"],
+    "answer": 0
+  }
+]
+

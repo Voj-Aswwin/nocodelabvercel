@@ -1,0 +1,83 @@
+[
+  {
+    "type": "concept",
+    "title": "What is Cursor?",
+    "text": "Cursor is an AI-powered coding editor that helps you build faster by understanding your codebase and providing intelligent suggestions."
+  },
+  {
+    "type": "concept",
+    "title": "Why use Cursor?",
+    "text": "It speeds up development with AI prompts, context-aware tools, and intelligent automation that understands your project."
+  },
+  {
+    "type": "concept",
+    "title": "Key Features",
+    "text": "Cursor offers chat-based coding, codebase indexing, and AI that reads your entire project to provide better suggestions."
+  },
+  {
+    "type": "quiz",
+    "question": "What does Cursor help you do?",
+    "options": ["Design UI", "Code faster"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Getting Started",
+    "text": "Simply install Cursor, open your project, and start chatting with AI about your code. It's like having a pair programming partner."
+  },
+  {
+    "type": "concept",
+    "title": "AI Chat",
+    "text": "Use Cursor's chat to ask questions, generate code, refactor, and debug. The AI understands your entire codebase context."
+  },
+  {
+    "type": "quiz",
+    "question": "Cursor's AI can understand your entire codebase. True or False?",
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "type": "concept",
+    "title": "Composer Mode",
+    "text": "Composer mode lets you edit multiple files at once with natural language instructions, making large refactors effortless."
+  },
+  {
+    "type": "concept",
+    "title": "Best Practices",
+    "text": "Be specific in your prompts, review AI suggestions, and use Cursor to learn new patterns while building faster."
+  },
+  {
+    "type": "quiz",
+    "question": "What is Composer mode used for?",
+    "options": ["Single file editing", "Multi-file editing with natural language"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Keyboard Shortcuts",
+    "text": "Learn Cmd+K for inline edits, Cmd+L for chat, and Cmd+I for Composer. These shortcuts make you incredibly fast."
+  },
+  {
+    "type": "concept",
+    "title": "Codebase Indexing",
+    "text": "Cursor indexes your entire codebase, so the AI knows about all your files, functions, and patterns when helping you."
+  },
+  {
+    "type": "quiz",
+    "question": "Which shortcut opens the chat?",
+    "options": ["Cmd+K", "Cmd+L"],
+    "answer": 1
+  },
+  {
+    "type": "concept",
+    "title": "Tips for Success",
+    "text": "Start with small tasks, gradually use more advanced features, and always review AI-generated code before committing."
+  },
+  {
+    "type": "quiz",
+    "question": "Should you review AI-generated code before using it?",
+    "options": ["Yes, always", "No, it's always perfect"],
+    "answer": 0
+  }
+]
+
